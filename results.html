@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Итоги оценки · мокапы Stellas</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body data-page="results">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html"><span class="brand-mark">S</span><span>Stellas · мокапы</span></a>
+    <nav class="nav" aria-label="Разделы"><a class="nav-link" href="index.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg><span>Все мокапы</span></a><a class="nav-link" href="landing.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><path d="M4 9h16"/><path d="M8 13h5M8 16h8"/></svg><span>Лендинг</span></a><a class="nav-link is-current" href="results.html" aria-current=page><svg class="i" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19V9M12 19V5M19 19v-7"/><path d="M3 19h18"/></svg><span>Итоги</span></a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <h1>Итоги</h1>
+    <p class="lead">Мокапы отсортированы по оценке. Сначала те, что ты берёшь на лендинг.</p>
+    <div class="intro-actions">
+      <button class="btn btn-primary" type="button" data-copy><svg class="i" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8.5" y="8.5" width="11" height="11" rx="2"/><path d="M15.5 8.5V6a1.5 1.5 0 0 0-1.5-1.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5"/></svg><span>Скопировать итоги</span></button>
+      <button class="btn" type="button" data-download><svg class="i" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5"/><path d="M5 19.5h14"/></svg><span>Скачать JSON</span></button>
+      <button class="btn btn-quiet" type="button" data-reset><svg class="i" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4.5 4.5v4h4"/></svg><span>Сбросить оценки</span></button>
+    </div>
+    <p class="saved" data-saved aria-live="polite"></p>
+  </section>
+  <section class="summary" data-summary></section>
+  <section class="res-list" data-results></section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>Скриншоты: <a href="https://stellasdeutsch-dev.github.io/stellas-demo/">демо Stellas</a>. Мокапы: <a href="https://www.figma.com/design/81FAl9NwIT5gjdGB7X6MCy/mockups">файл Figma</a>.</span>
+    <span>Оценки сохраняются только в этом браузере.</span>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
