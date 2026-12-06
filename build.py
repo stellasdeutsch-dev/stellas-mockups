@@ -11,10 +11,15 @@ DEMO = "https://stellasdeutsch-dev.github.io/stellas-demo/"
 FIGMA = "https://www.figma.com/design/81FAl9NwIT5gjdGB7X6MCy/mockups"
 
 SCREEN = {
-    "plan": "План", "progress": "Прогресс", "grammar": "Грамматика", "review": "Карточки",
-    "roadmap": "Дорожная карта", "lexicon": "Лексика", "level-test": "Тест уровня",
-    "start": "Знакомство", "exercise": "Упражнение", "profile": "Профиль",
-    "games": "Игры", "library": "Подборка",
+    "a-main": "A0–A2: главная", "b-main": "B1–C1: главная",
+    "a-main-2": "A0–A2: главная, ниже", "b-main-2": "B1–C1: главная, ниже",
+    "a-main-srs": "A0–A2: система повторений", "b-main-srs": "B1–C1: система повторений",
+    "a-grammar": "A0–A2: грамматика", "b-grammar": "B1–C1: грамматика",
+    "a-lex": "A0–A2: лексика", "b-lex": "B1–C1: лексика",
+    "a-newlex": "A0–A2: новая лексика", "b-newlex": "B1–C1: новая лексика",
+    "a-roadmap": "A0–A2: дорожная карта", "b-roadmap": "B1–C1: дорожная карта",
+    "a-exam": "A0–A2: экзамен", "b-exam": "B1–C1: экзамен",
+    "a-reading": "A0–A2: чтение", "b-words": "B1–C1: слова",
 }
 
 PHONES = {1: "1 телефон", 2: "2 телефона", 3: "3 телефона", 4: "4 телефона"}
@@ -55,8 +60,21 @@ MOCKUPS += [
     {"slug": "mac-air-light", "device": "mac", "title": "MacBook Air · светлый фон", "screens": ["lexicon"], "figma": "macbook / Macbook Air - Light Background · Stellas"},
     {"slug": "mac-pro-light", "device": "mac", "title": "MacBook Pro · светлый фон", "screens": ["plan"], "figma": "macbook / Macbook Pro - Light Background · Stellas"},
     {"slug": "mac-pro-dark", "device": "mac", "title": "MacBook Pro · тёмный фон", "screens": ["progress"], "figma": "macbook / Macbook Pro - Dark Background · Stellas"},
+    {"slug": "ipad-air-2020", "device": "ipad", "title": "iPad Air 2020 · пять цветов", "screens": [], "figma": "ipad / iPad Air (2020) · Stellas"},
+    {"slug": "ipad-air-2022", "device": "ipad", "title": "iPad Air 2022 · пять цветов", "screens": [], "figma": "ipad / iPad Air (2022) · Stellas"},
+    {"slug": "ipad-air-2025", "device": "ipad", "title": "iPad Air 2025 · четыре цвета", "screens": [], "figma": "ipad / iPad Air (2025) · Stellas"},
+    {"slug": "ipad-air-flat", "device": "ipad", "title": "iPad Air · плоский и контурный", "screens": [], "figma": "ipad / iPad Air Flat & Outline · Stellas"},
+    {"slug": "ipad-set", "device": "ipad", "title": "iPad · набор компонентов", "screens": [], "figma": "ipad / iPad · Stellas"},
+    {"slug": "ipad-screens", "device": "ipad", "title": "iPad · экраны 1366 и 1024", "screens": [], "figma": "ipad / ipad screen · Stellas"},
+    {"slug": "mac-air-m2", "device": "mac", "title": "MacBook Air M2 · четыре цвета", "screens": [], "figma": "macbook / MacBook Air M2 · Stellas"},
+    {"slug": "mac-air-m3", "device": "mac", "title": "MacBook Air M3 · четыре цвета", "screens": [], "figma": "macbook / MacBook Air M3 · Stellas"},
+    {"slug": "mac-air-m4", "device": "mac", "title": "MacBook Air M4 · четыре цвета", "screens": [], "figma": "macbook / MacBook Air M4 · Stellas"},
 ]
 DEVICE = {"iphone": "iPhone", "ipad": "iPad", "mac": "MacBook"}
+# Какие страницы Notion Stellas стоят на экранах каждого мокапа
+NOTION_SCREENS = {"iphone-x1-1": ["a-main"], "iphone-x1-2": ["b-grammar"], "iphone-x1-3": ["a-lex"], "iphone-x1-4": ["b-main-2"], "iphone-x1-5": ["a-roadmap"], "iphone-x2-1": ["b-main-2", "a-roadmap"], "iphone-x2-2": ["b-newlex", "a-grammar"], "iphone-x2-3": ["b-main", "a-exam"], "iphone-x2-4": ["b-lex", "a-main-srs"], "iphone-x2-5": ["b-roadmap", "a-newlex"], "iphone-x3-1": ["a-grammar", "b-main", "a-exam"], "iphone-x3-2": ["b-lex", "a-main-srs", "b-roadmap", "a-newlex"], "iphone-x3-3": ["b-exam", "a-main-2", "b-words"], "iphone-x3-4": ["a-reading", "b-main-srs", "a-main"], "iphone-x3-5": ["b-grammar", "a-lex", "b-main-2"], "iphone-x4-1": ["b-lex", "a-main-srs", "b-roadmap", "a-newlex"], "iphone-x4-2": ["b-exam", "a-main-2", "b-words", "a-reading"], "iphone-x4-3": ["b-main-srs", "a-main", "b-grammar", "a-lex"], "iphone-x4-4": ["b-main-2", "a-roadmap", "b-newlex", "a-grammar"], "iphone-x4-5": ["b-main", "a-exam", "b-lex", "a-main-srs"], "iphone16plus": ["a-main", "b-grammar"], "iphone16": ["b-main", "a-lex"], "ipad-1": ["a-roadmap"], "ipad-2": ["a-main"], "ipad-3": ["a-roadmap", "b-newlex"], "ipad-4": ["b-main"], "ipad-5": ["b-grammar"], "ipad-6": ["a-newlex", "a-lex"], "ipad-combo": ["b-roadmap", "b-lex", "b-main"], "ipadpro-land": ["a-grammar"], "ipadpro-port": ["a-grammar"], "ipadmini-port": ["a-grammar"], "ipadmini-land": ["b-roadmap"], "mac-tilt": ["a-main"], "mac-scene": ["a-main"], "mac-front": ["b-main"], "mac-air-dark": ["a-grammar"], "mac-air-light": ["b-roadmap"], "mac-pro-light": ["b-main"], "mac-pro-dark": ["a-lex"], "ipad-air-2020": ["a-main", "b-grammar", "a-lex", "b-main", "a-roadmap"], "ipad-air-2022": ["b-main", "a-roadmap", "b-newlex", "a-grammar", "b-lex"], "ipad-air-flat": ["a-grammar", "b-lex"], "ipad-air-2025": ["a-newlex", "a-main", "b-grammar", "a-lex"], "ipad-set": ["b-roadmap", "b-lex", "a-grammar", "b-grammar", "a-lex"], "ipad-screens": ["a-roadmap", "a-main"], "mac-air-m4": ["a-main", "b-grammar", "a-roadmap", "b-main"], "mac-air-m2": ["b-main", "a-grammar", "b-roadmap", "a-lex"], "mac-air-m3": ["a-lex", "b-lex", "a-newlex", "a-main"]}
+for _m in MOCKUPS:
+    _m["screens"] = NOTION_SCREENS[_m["slug"]]
 for _m in MOCKUPS:
     _m["title"] = _m["title"].replace(" · ", "\u00a0· ")
 
@@ -132,7 +150,7 @@ def foot(depth):
     p = "../" * depth
     return f"""<footer class="foot">
   <div class="wrap foot-in">
-    <span>Скриншоты: <a href="{DEMO}">демо Stellas</a>. Мокапы: <a href="{FIGMA}">файл Figma</a>.</span>
+    <span>Скриншоты: страницы Notion Stellas, снятые под размер каждого устройства. Мокапы: <a href="{FIGMA}">файл Figma</a>.</span>
     <span>Оценки сохраняются только в этом браузере.</span>
   </div>
 </footer>
@@ -171,7 +189,7 @@ def build_index():
 <main class="wrap">
   <section class="intro">
     <h1>Мокапы Stellas</h1>
-    <p class="lead">{len(MOCKUPS)} мокапов из файла Figma, заполненных экранами платформы Stellas. Открой мокап, сравни с оригиналом, посмотри, как он встанет на лендинг, и поставь оценку.</p>
+    <p class="lead">{len(MOCKUPS)} мокапов из файла Figma, заполненных скриншотами Notion Stellas. Открой мокап, сравни с оригиналом, посмотри, как он встанет на лендинг, и поставь оценку.</p>
     <div class="progress-box">
       <div class="progress-text"><b data-rated>0</b> из {len(MOCKUPS)} оценено</div>
       <div class="bar"><span data-bar></span></div>

@@ -141,7 +141,7 @@
       noteTimer = setTimeout(function () { r.note = note.value; commit("Комментарий сохранён"); }, 400);
     });
 
-    // «Следующий» ведёт к следующему мокапу без оценки, если такой есть
+    // "Следующий" ведёт к следующему мокапу без оценки, если такой есть
     document.addEventListener("keydown", function (e) {
       if (e.target === note || e.metaKey || e.ctrlKey || e.altKey) return;
       if (e.key === "ArrowRight") { location.href = $("[data-next]").href; }
@@ -203,7 +203,7 @@
       LIST.forEach(function (m) {
         var r = all[m.slug];
         if (!isRated(r)) return;
-        lines.push(m.title + " — " + (r.stars ? r.stars + "/5" : "без звёзд") +
+        lines.push(m.title + ": " + (r.stars ? r.stars + "/5" : "без звёзд") +
           (r.verdict ? ", " + VERDICT[r.verdict] : "") + (r.note ? ". " + r.note.trim() : ""));
       });
       if (lines.length === 2) lines.push("Пока ничего не оценено.");
